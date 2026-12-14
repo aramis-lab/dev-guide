@@ -64,4 +64,15 @@ plugins:
 nav:
   - Home: index.md
   - Slides: https://www.aramislab.fr/dev-guide/
-  - Session 1: first-session.md
+  - Audit your code: 1-audit.md
+  - Improve your code: 2-improve.md 
+  - Code Versioning: 3-versioning.md
+  - Dependency Management: 4-dependencies.md
+  - Documentation: 5-documentation.md
+  - Tests: 6-tests.md
+  - Publishing a package: 7-packaging.md
+  - Project lifecycle (advanced):
+    - lifecycle/index.md
+  - Extras:
+    - Docker: extras/docker.md
+
