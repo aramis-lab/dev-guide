@@ -44,7 +44,7 @@ python3 -m pip install -r requirements-docs.txt
 To open one of your presentation, run:
 
 ```bash
-npm run dev slides/<x-presentation>.md # for example npm run dev slides/1-example.md
+npm run dev slides/<x-presentation>.md # for example npm run dev slides/1-introduction.md
 ```
 
 You can modify the corresponding markdown and view the changes live.
@@ -57,7 +57,7 @@ To build the entire website with all your presentations, run:
 npm run site
 ```
 
-Then, open `http://localhost:3000/<your-repo>/`.
+Then, open `http://localhost:3000/dev-guide/`.
 
 The homepage also links to the **practical sessions**, built from Markdown in `pages/`.
 
@@ -91,7 +91,7 @@ Then, modify the `mkdocs.yml` to add your page in the `nav:` section.
 nav:
   - Home: index.md
   ...
-  - Session X: x-new_session.md
+  - Session X: X-new_session.md
 ```
 
 Then, modify `index.html` by adding a reference to your new practical session:
@@ -101,7 +101,7 @@ Then, modify `index.html` by adding a reference to your new practical session:
       <h2 id="pages-heading">Practical sessions</h2>
       <div class="menu-grid">
         ...
-        <a class="menu-card" href="pages/x-new_session/">
+        <a class="menu-card" href="pages/X-new_session/">
           <h3>Session X</h3>
           <p>Blabla</p>
         </a>
