@@ -23,7 +23,7 @@
               </a>
 
               <a
-                href="https://github.com/aramis-lab/course-resources-template"
+                href="https://github.com/aramis-lab/dev-guide"
                 target="_blank"
                 rel="noopener"
                 title="Slides repository"

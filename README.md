@@ -1,6 +1,6 @@
 # Template for course resources
 
-To build a series of HTML presentations and practical sessions from Markdown files, like [this one](https://www.aramislab.fr/course-resources-template/).
+To build a series of HTML presentations and practical sessions from Markdown files, like [this one](https://www.aramislab.fr/dev-guide/).
 
 If you are only interested in HTML slides, prefer [this template](https://github.com/aramis-lab/multiple-dev-presentations) or [this one](https://github.com/aramis-lab/dev-presentation).
 
@@ -12,7 +12,7 @@ To create your own presentations, [create a GitHub repository in the ARAMIS Lab 
 
 ## Setup
 
-Once you have created your repo from this template, look for all the occurrences of `course-resources-template` and **replace them with the name of your repository**.
+Once you have created your repo from this template, look for all the occurrences of `dev-guide` and **replace them with the name of your repository**.
 
 ## Installation
 
@@ -99,7 +99,7 @@ Then, modify the `mkdocs.yml` to add your page in the `nav:` section.
 ```yaml
 nav:
   - Home: index.md
-  - Slides: https://www.aramislab.fr/course-resources-template/
+  - Slides: https://www.aramislab.fr/dev-guide/
   - Session 1: first-session.md
   - Session 2: second-session.md
 ```

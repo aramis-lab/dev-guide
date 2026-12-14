@@ -1,13 +1,13 @@
 site_name: Template for a course with practical sessions
 site_author: ARAMIS Lab contributors
-site_url: https://www.aramislab.fr/course-resources-template/
+site_url: https://www.aramislab.fr/dev-guide/
 site_description: Template for presenting course resources, including lab assignments.
 docs_dir: pages
 site_dir: public/pages
 
 # Repository
-repo_name: aramis-lab/course-resources-template
-repo_url: https://github.com/aramis-lab/course-resources-template
+repo_name: aramis-lab/dev-guide
+repo_url: https://github.com/aramis-lab/dev-guide
 
 # Copyright
 copyright: '&copy; 2026 ARAMIS Lab'
@@ -63,5 +63,5 @@ plugins:
 # Page tree
 nav:
   - Home: index.md
-  - Slides: https://www.aramislab.fr/course-resources-template/
+  - Slides: https://www.aramislab.fr/dev-guide/
   - Session 1: first-session.md
